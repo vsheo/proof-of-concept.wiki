@@ -208,19 +208,32 @@ Perceived performance kan je website sneller laten voelen dan het is, door bijvo
 
 
 
-### Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
-Dit betekent dat ik met HTML alleen al een UI state heb die de gebruiker feedback geeft op zijn interacties met de website, en daarna verbeteringen maak met CSS en JavaScript.
-
-### Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
-ik ben hiermee bezeig te oefenen bij de deeltaak progressive enhancement
+## Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
+Ik kan een component alleen met HTML al werkend maken, en UI states maken met css en js die de gebruiker feedback geeft op zijn interacties met de website
 
 
-### Ik kan scroll-driven animations inzetten om de UI beter te maken
-Ik heb een scroll driven animatie gemaakt voor de header. Bij een scroll naar beneden gaat de header uit het scherm, en bij een scroll naar boven komt deze terug. Hierdoor is er meer ruimte op het scherm voor de content. Als de gebruiker de header weer nodig heeft, komt deze makkelijk terug. Voor mobiel is dit heel handig, omdat het scherm klein is, en als de gebruiker ver onderaan is, hoeft hij niet helemaal naar boven te scrollen om de header terug te vinden.
-[scroll event listener](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/public/scripts/main.js#L108-L129)
 
 
-### Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
-- In HTML hoef ik niks extra's te doen, omdat de browser de code overslaat als hij het niet herkent
+
+## Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+ik kan inzien wat de core functionality is van een component. en daarop verder bouwen zodat het altijd werkt.
+
+
+
+
+
+## Ik kan scroll-driven animations inzetten om de UI beter te maken
+ik kan scroll driven animations gebruiken. ik het hiermeen een carrousel gemaakt die volledig met CSS werkt
+
+
+
+
+
+## Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+- In HTML slaat de browser de code over als hij het element niet herkent. hier moet ik zelf erop letten dat de browser deze element herkent. en iets bedenken als dat niet zo is
 - In CSS kun je gebruik maken van @supports, de code hier binnen werkt dan alleen als de browser het herkent
 - In JavaScript kun je if statements gebruiken om te controleren of de browser het herkent, dit wordt ook overgeslagen als de browser het niet herkent
+
+
+
+
