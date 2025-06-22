@@ -175,9 +175,18 @@ In [JavaScript](https://github.com/vsheo/proof-of-concept/blob/5ca54ce7826235182
 
 
 
-## Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop (1)
+## Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop (2)
 Promises is een onderdeel van async functies en zorgt ervoor dat je code wacht totdat de vorige regel code klaar is, voordat het verder gaat.
-De rest van deze concepten ken ik nog niet.
+
+closures: dit is wanneer je een functie aanroept, wat eruit komt
+bijvoorbeeld `result = searchFunctie(input)`
+result is dan gelijk aan wat uit de search functie komt
+
+scope: heeft te maken waar je je variablen aanmaakt. global scope betekent dat je het overal kan gebruiken.
+maar als je het in een functie aan maakt, dan kan je alleen in die functie ermee werken.
+
+callbacks en event loop heb ik nog niet gebruikt
+
 
 
 
